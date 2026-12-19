@@ -1,9 +1,0 @@
-# Delivery stations in map coordinates (the map frame equals the Gazebo world frame).
-# Each goal is the floor mark in front of the station's bench; yaw (radians)
-# points the robot at the bench. `charging` is also where the robot spawns.
-stations:
-  receiving: {x: -11.6, y: -4.5, yaw: 3.14159}
-  packing:   {x: -11.6, y:  4.5, yaw: 3.14159}
-  dispatch:  {x:  11.6, y:  4.5, yaw: 0.0}
-  returns:   {x:  11.6, y: -4.5, yaw: 0.0}
-  charging:  {x:   0.0, y: -8.4, yaw: 1.5708}

@@ -1,7 +1,0 @@
-# Demo delivery orders, run in this order by the delivery manager
-# (ros2 launch autonomous_delivery_robot delivery.launch.py demo:=true).
-# pickup / dropoff are station names from stations.yaml.
-orders:
-  - {pickup: receiving, dropoff: packing,   item: "Parts crate"}
-  - {pickup: packing,   dropoff: dispatch,  item: "Customer order #1042"}
-  - {pickup: returns,   dropoff: receiving, item: "Returned scanner"}
